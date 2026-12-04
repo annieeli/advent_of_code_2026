@@ -59,9 +59,6 @@ public class Day1{
     public static void main(String[] arg) throws IOException {
         List<Integer> input = GetInput.getListAsInt("1");
 
-        part1(input);
-        part2(input);
-
         System.out.println("Part 1: " + part1(input));
         System.out.println("Part 2: " + part2(input));
     }

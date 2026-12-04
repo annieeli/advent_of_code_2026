@@ -19,4 +19,9 @@ public class GetInput {
         String filePath = String.format("inputs/Day%s_input.txt", day);
         return Files.readString(Path.of(filePath));
     }
+
+    public static char[][] get2dCharArray(String day) throws IOException {
+        String filePath = String.format("inputs/Day%s_input.txt", day);
+        return Files.readAllLines(Path.of(filePath)).stream().map(String::toCharArray).toArray(char[][]::new);
+    }
 }
